@@ -1,8 +1,9 @@
 # Hello, i'm Joshua Edmond
 
+## Introduction 
 I'm a Undergrad with a deep interest in information technology, specifically towards cybersecuirty. I currently achieved the Comptia Security+, AZ-900 Azure Fundamentals, 98-349 Windows operating systems fundamentals and 
 
-## OBJECTIVE
+## Objectives
 My goal is to achieve the CompTIA A+, Network+, Azure az-104, CISCO CCNA, and CISSP. 
 I plan to become a SOC analyst in the near future and created projects to showcase my skillset. with my passion for solving complex problems and utilating mitigation techniques to protect systems, i'll become a refined SOC analyst, becoming a great asset to the work environment.
 
